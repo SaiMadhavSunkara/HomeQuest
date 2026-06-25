@@ -1,9 +1,9 @@
-package com.first.springboot.project.HomeQuest.controllers;
+package com.first.springboot.project.HomeQuest.model;
 
 
 import java.time.LocalDateTime;
 
-public class propertyController {
+public class Property {
     private Long id;
 
     private String title;
